@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Aion2EspOverlay.Core</RootNamespace>
+  </PropertyGroup>
+</Project>

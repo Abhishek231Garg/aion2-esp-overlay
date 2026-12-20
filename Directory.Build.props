@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>Aion2EspOverlay</RootNamespace>
+    <AssemblyName>$(MSBuildProjectName)</AssemblyName>
+    <Version>0.4.2</Version>
+    <Authors>aion2-esp-overlay contributors</Authors>
+    <RepoUrl>https://github.com/aion2-esp-overlay/aion2-esp-overlay</RepoUrl>
+  </PropertyGroup>
+</Project>
